@@ -1,4 +1,4 @@
-FROM amazonlinux@sha256:3d8551cc614021b91b8079a8924cc32b8e95c556da686740db2ac38dec438987
+FROM amazonlinux@sha256:420626b3a88df1e5f87b9edb925aabe5ba35d1637b7ada340221f84895b61586
 
 RUN yum install -y \
   zip \
